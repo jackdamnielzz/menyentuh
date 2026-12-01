@@ -21,6 +21,9 @@ One line per decision, newest at the bottom. What the owner decided is never ask
 - Owner said yes (1 December 2026) to all three: the round goes live (pushed, live pages checked); the FAQ
   sentence "het precieze adres krijg je van mij als je een afspraak maakt" is true and stays; the lead may use
   his Chrome with his Google account to register the site at Google Search Console and Bing Webmaster Tools.
+- Changed the same day: the owner does the registration at Google and Bing HIMSELF, with word-for-word guidance
+  from the lead; no use of his Chrome. He pastes Google's HTML tag in the chat, the lead puts it in `index.html`
+  and pushes, then he clicks verify. Bing afterwards through "import from Google Search Console".
 - The line "maandagavond, vanaf 20:00" stays on the duo page (he was told and did not object).
 - The spacing of the "Lees meer over …" links on `behandelingen.html` is fixed in the next round that touches
   the CSS, not on its own (a CSS change needs a new `?v=` on all 15 pages).

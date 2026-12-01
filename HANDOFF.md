@@ -20,10 +20,11 @@ The owner said yes to all three questions (1 December 2026). `main` is pushed; a
 www.menyentuh.nl and the home page shows the new version. Worktrees and branches are removed.
 
 ## Next steps
-1. Register the site at Google Search Console and Bing Webmaster Tools through the owner's Chrome (he agreed):
-   URL-prefix property `https://www.menyentuh.nl/`, verify with a meta tag in `index.html` (builder, then push),
-   submit `sitemap.xml`; Bing can import from Search Console. Blocked until the Chrome connection is on: this
-   session had no Chrome tools.
+1. The owner registers the site at Google Search Console himself, guided step by step (his choice; no Chrome
+   connection). Steps given: add URL-prefix property `https://www.menyentuh.nl/`, choose "HTML-tag", paste the
+   tag in the chat. Then: put the tag in the `<head>` of `index.html`, push, check it is live, tell him to click
+   verify, then guide him to submit `sitemap.xml`. After that Bing Webmaster Tools via "import from Google
+   Search Console".
 2. Later: free listings elsewhere (e.g. VisitFlevoland); add the phone number to the Google Business Profile.
 
 ## Watch out
