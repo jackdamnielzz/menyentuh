@@ -4,48 +4,37 @@
 Make www.menyentuh.nl (massage practice of Quirina Maas, Lelystad; the owner's wife) findable in Google, on the
 Google map and in AI assistants.
 
-## Done this session
-- Full audit (code, live site, competition, Google/AI vendor rules) reported to the owner. No code was changed.
-- WhatsApp summary for his wife written and handed over.
-- Confirmed by the owner's screenshot: a Google Business Profile EXISTS (name Menyentuh, "Massage therapist",
-  address hidden, service area around Lelystad, 1 review, website set, phone number missing).
+## Done
+- Audit reported; WhatsApp summary for his wife handed over. A Google Business Profile exists (phone number
+  missing there).
+- Findability round built by three builders and merged into local `main` (NOT pushed, nothing is live):
+  titles/h1 with "massage" + "Lelystad", canonical + og:url, footer with Lelystad and phone on every page,
+  JSON-LD on index (telephone, areaServed, founder, duo and home offers, price range €35–€240), three extra FAQ
+  questions on contact, five new pages `<treatment>-lelystad.html`, sitemap with 12 URLs, `?v=20261201`.
+- Full check on the merged tree passed (script was in the session scratchpad; rules listed in `docs/lessons.md`).
+  Screenshots desktop + phone looked right.
+- `docs/decisions.md` and `docs/lessons.md` exist.
 
-## In progress
-The owner said "yes, apply everything to the website". Planning had just started; no worktree, no builder, no
-edit exists yet.
+## Waiting for the owner
+1. May it go live (push `main`)?
+2. Is the FAQ sentence on `contact.html` true: "het precieze adres krijg je van mij als je een afspraak maakt"
+   (text and FAQPage markup, both)? If not, reword both identically.
+3. May the lead use his Chrome with his Google account to register the site at Google Search Console and Bing?
 
 ## Next steps
-1. Create three hand-made worktrees and start three Opus builders that share no file:
-   - A1: `index.html`, `behandelingen.html`, `contact.html`: h1 and first paragraph with "massage" + "Lelystad",
-     titles with place name, canonical + og:url, JSON-LD on index (telephone, openingHours, areaServed, founder,
-     duo massage and massage at home in the offer list, correct price range, drop wa.me from sameAs), more FAQ
-     questions on contact (where, at home, duo price) in text and FAQPage markup, links from each treatment card
-     to its new page.
-   - A2: `tarieven.html`, `reviews.html`, `afspraak.html`, `privacy.html`, `404.html`: titles with place name, h1
-     with keyword, canonical + og:url.
-   - B: NEW files only, one page per treatment (`zwangerschapsmassage-lelystad.html`,
-     `hoofdpijnmassage-lelystad.html`, `ontspanningsmassage-lelystad.html`, `massage-aan-huis-lelystad.html`,
-     `duomassage-lelystad.html`), 300+ words each, plus `sitemap.xml` (new URLs, fresh lastmod) and appended CSS.
-   - Same footer on every page, given word for word in each brief: add "Lelystad" and the visible phone number
-     (already public in the wa.me links). Same `?v=` value on every page.
-2. Merge, read the diff, screenshot desktop + mobile, show the owner. NOTHING goes live before he says yes.
-3. After his yes: push, then register the site in Google Search Console and Bing Webmaster Tools (URL-prefix
-   property with a meta tag in the site; Bing can import from Search Console), submit the sitemap.
-4. Later: free listings elsewhere (e.g. VisitFlevoland). Create `docs/decisions.md` and `docs/lessons.md`.
-
-## Open questions for the user
-- May the lead use his Chrome with his Google account to register the site at Google and Bing? (asked twice, not
-  answered yet; the Chrome extension was not connected.)
+1. After his yes: push, check the live pages, then Search Console + Bing Webmaster Tools (URL-prefix property,
+   meta tag in the site; Bing can import from Search Console), submit the sitemap.
+2. Remove the worktrees `.claude/worktrees/seo-a1`, `seo-a2`, `seo-b` and their branches (merged; plain
+   `git worktree remove` + `git branch -d`).
+3. Later: free listings elsewhere (e.g. VisitFlevoland); add the phone number to the Google Business Profile.
 
 ## Watch out
-- New page copy may use only facts already on the site; no health claims, no invented details about the practice.
-- The practice address stays hidden. Albatroslaan 215 on `behandelingen.html:152` is another practice's room
-  (Herodicus), used for the duo massage only; make that clear so Google does not take it as the business address.
-- Do not add Review/AggregateRating markup for the 18 own testimonials (not eligible). Skip llms.txt (no vendor
-  uses it). Do not propose Fresha/Treatwell (paid).
-- `/behandelingen` without `.html` gives 404 on the live site; all links and the sitemap use `.html`, keep that.
-- Lesson: a web search tool is not Google. It reported "no business profile" while one exists; check Maps in the
-  real browser before stating that something is absent.
-- `output/email-preview.html` is untracked and was there before this session; left alone.
-- Unused large files in `assets/` (two PNGs of 2.3 MB and 1.7 MB, two JPGs) could be removed; deletion needs
-  his yes.
+- The duo page states "maandagavond, vanaf 20:00" (true, also on `afspraak.html:106`); the owner earlier removed
+  that line from the duo card on `behandelingen.html` (commit 6694522). Told to him; remove from
+  `duomassage-lelystad.html:142,195` if he objects.
+- Small polish left open: the "Lees meer over …" links in the cards on `behandelingen.html` sit directly under
+  the text without spacing.
+- No opening hours in JSON-LD: hours are database rows, not fixed.
+- The practice address stays hidden; Albatroslaan 215 is Herodicus' room (duo only), never in markup.
+- `output/email-preview.html` is untracked and older than these sessions; left alone.
+- Unused large files in `assets/` could be removed; deletion needs his yes.

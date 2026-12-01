@@ -7,5 +7,15 @@ Short rules, each with the example that caused it. Merge into an existing rule, 
   Business Profile" while the owner's screenshot showed one exists.
 - **Links never without `.html`.** `/behandelingen` gives a 404 on the live site; every link, canonical and sitemap
   entry uses the full file name.
+- **Screenshots without a window: wait for the animations and stay at 500 px or wider.** Edge headless
+  (`--headless=new --screenshot`) needs `--virtual-time-budget=6000`, otherwise the hero is caught half faded in;
+  and below about 500 px window width it crops the page instead of narrowing it. Both looked like layout bugs on
+  1 December 2026 and were false alarms. Give it its own `--user-data-dir`, a time limit and a closed stdin.
+- **A brief must not carry facts the site does not have.** Example (1 December 2026): the lead's brief said "the
+  exact address is given at booking"; the builder put it in the FAQ, while the booking confirmation only says
+  "Praktijk in Lelystad". Check each fact in a brief against the site, or mark it "to confirm with the owner".
+- **Shortcut that worked:** three builders on file sets that share nothing merged without a conflict; one check
+  script over the merged tree (JSON-LD parses, links exist and end in `.html`, canonical, one h1, footer phone,
+  sitemap files exist) covers the whole round.
 - **Page copy uses only facts already on the site.** No health claims beyond the careful wording that is there
   ("kan helpen bij"), no invented details about the practice.
