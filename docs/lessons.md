@@ -17,5 +17,8 @@ Short rules, each with the example that caused it. Merge into an existing rule, 
 - **Shortcut that worked:** three builders on file sets that share nothing merged without a conflict; one check
   script over the merged tree (JSON-LD parses, links exist and end in `.html`, canonical, one h1, footer phone,
   sitemap files exist) covers the whole round.
+- **Everything in the repo is served by the website unless `.vercelignore` names it.** Example (1 December 2026):
+  `HANDOFF.md`, `docs/`, the intake forms and loose images answered 200 on www.menyentuh.nl. Every new internal
+  file or folder goes into `.vercelignore` in the same commit; after a push, check one internal file gives 404.
 - **Page copy uses only facts already on the site.** No health claims beyond the careful wording that is there
   ("kan helpen bij"), no invented details about the practice.
