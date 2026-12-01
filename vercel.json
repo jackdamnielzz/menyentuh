@@ -13,7 +13,18 @@
       "statusCode": 301
     },
     { "source": "/index.html", "destination": "/", "statusCode": 301 },
-    { "source": "/over.html", "destination": "/", "statusCode": 301 }
+    { "source": "/over.html", "destination": "/", "statusCode": 301 },
+    { "source": "/behandelingen", "destination": "/behandelingen.html", "statusCode": 301 },
+    { "source": "/tarieven", "destination": "/tarieven.html", "statusCode": 301 },
+    { "source": "/reviews", "destination": "/reviews.html", "statusCode": 301 },
+    { "source": "/afspraak", "destination": "/afspraak.html", "statusCode": 301 },
+    { "source": "/contact", "destination": "/contact.html", "statusCode": 301 },
+    { "source": "/privacy", "destination": "/privacy.html", "statusCode": 301 },
+    { "source": "/zwangerschapsmassage-lelystad", "destination": "/zwangerschapsmassage-lelystad.html", "statusCode": 301 },
+    { "source": "/hoofdpijnmassage-lelystad", "destination": "/hoofdpijnmassage-lelystad.html", "statusCode": 301 },
+    { "source": "/ontspanningsmassage-lelystad", "destination": "/ontspanningsmassage-lelystad.html", "statusCode": 301 },
+    { "source": "/massage-aan-huis-lelystad", "destination": "/massage-aan-huis-lelystad.html", "statusCode": 301 },
+    { "source": "/duomassage-lelystad", "destination": "/duomassage-lelystad.html", "statusCode": 301 }
   ],
   "headers": [
     {
@@ -29,6 +40,10 @@
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
       ]
+    },
+    {
+      "source": "/favicon.ico",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }]
     },
     {
       "source": "/beheer.webmanifest",
