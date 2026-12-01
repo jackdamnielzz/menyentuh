@@ -51,4 +51,13 @@ One line per decision, newest at the bottom. What the owner decided is never ask
   revisit if Bing stays slow).
 - Topics that need Quirina's own answers before they can go on the site: cadeaubon, travel costs for home
   visits, from how many weeks a pregnancy massage, insurance, what is needed at home.
+- Owner said yes (1 December 2026): the technical round goes live once merged and checked; and he wants
+  step-by-step guidance for the Google Business Profile, Bing Places and Apple Maps (he does it himself).
+- Access to search data (owner's wish, 1 December 2026): the lead may fetch Search Console and Bing statistics
+  when he asks. Built by borrowing from his MaasISO project: scripts `scripts/gsc.mts` and `scripts/bing.mts`,
+  run with `node --env-file=D:/Programmeren/MaasISO/maasiso/.env.local`; no secret is copied into this project.
+  The same Google robot account (maasiso-bot, a service account) is used; the owner adds it as a user with full
+  rights to the menyentuh property in Search Console. The Bing key covers every site in his Bing account.
+  Write commands need an explicit `--ja`.
+- Which nearby places Quirina travels to: the owner asks her by WhatsApp; the "werkgebied" text waits for that.
 - Worktrees live in `.claude/worktrees/` and are kept out of git through `.git/info/exclude`.
