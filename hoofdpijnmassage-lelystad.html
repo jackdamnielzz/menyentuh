@@ -26,9 +26,14 @@
     <meta name="twitter:description" content="Hoofdpijnmassage in Lelystad bij Menyentuh: 60 minuten aandacht voor spierspanning in nek, schouders en hoofd, voor €65. Plan je afspraak bij Quirina." />
     <meta name="twitter:image" content="https://www.menyentuh.nl/assets/social-preview-1200x630.jpg" />
     <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="css/styles.css?v=20261201" />
-    <link rel="stylesheet" href="css/fonts.css?v=20261201" />
+    <link rel="icon" href="assets/favicon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="preload" href="assets/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/styles.css?v=20261202" />
+    <link rel="stylesheet" href="css/fonts.css?v=20261202" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -36,13 +41,10 @@
         "name": "Hoofdpijnmassage in Lelystad",
         "serviceType": "Hoofdpijnmassage",
         "description": "Massage gericht op het losmaken van spierspanning in nek, schouders en hoofd. Veel cliënten ervaren daarna minder hoofdpijn en meer rust.",
+        "@id": "https://www.menyentuh.nl/hoofdpijnmassage-lelystad.html#service",
         "url": "https://www.menyentuh.nl/hoofdpijnmassage-lelystad.html",
         "areaServed": { "@type": "City", "name": "Lelystad" },
-        "provider": {
-          "@type": "HealthAndBeautyBusiness",
-          "name": "Menyentuh",
-          "url": "https://www.menyentuh.nl/"
-        },
+        "provider": { "@id": "https://www.menyentuh.nl/#business" },
         "offers": {
           "@type": "Offer",
           "name": "Hoofdpijnmassage, 60 minuten",
@@ -162,14 +164,12 @@
 
             <h2>Praktisch</h2>
             <ul>
-              <li>Je bent welkom in mijn praktijk in Lelystad, van maandag t/m zondag, op afspraak. Meestal is er binnen enkele dagen plek.</li>
-              <li>Kom vooral in de kleding waarin jij je prettig voelt. Tijdens de sessie zorg ik altijd voor privacy en warmte.</li>
+              <li>Je bent welkom in mijn praktijk in Lelystad, van maandag t/m zondag, op afspraak.</li>
               <li>
                 Heb je een allergie of medische klacht? Laat bij het maken van je afspraak even weten dát je die hebt.
                 De details bespreken we samen bij de intake. Deel medische informatie liever niet via WhatsApp of het
                 contactformulier.
               </li>
-              <li>Kun je toch niet komen? Annuleer dan alsjeblieft minimaal 24 uur van tevoren.</li>
             </ul>
 
             <h2>Liever helemaal ontspannen?</h2>
@@ -178,6 +178,18 @@
               <a href="ontspanningsmassage-lelystad.html">ontspanningsmassage in Lelystad</a>. Wil je samen met
               iemand genieten? Kijk dan eens bij de <a href="duomassage-lelystad.html">duomassage in Lelystad</a>.
             </p>
+
+            <h2>Veelgestelde vragen</h2>
+            <h3>Hoe snel kan ik terecht?</h3>
+            <p>
+              Meestal is er binnen enkele dagen plek. Online plannen kan tot 12 uur voor de afspraak. Wil je korter
+              van tevoren terecht, stuur dan een
+              <a href="https://wa.me/31657768109" target="_blank" rel="noopener noreferrer">WhatsApp-bericht</a>.
+            </p>
+            <h3>Wat voor kleding trek ik aan?</h3>
+            <p>Kom vooral in de kleding waarin jij je prettig voelt. Tijdens de sessie zorg ik altijd voor privacy en warmte.</p>
+            <h3>Kan ik mijn afspraak annuleren of verzetten?</h3>
+            <p>Ja, dat kan kosteloos tot uiterlijk 24 uur van tevoren.</p>
           </div>
           <p class="form-hint spacer-sm treatment-disclaimer">
             Massage is geen vervanging voor medische zorg. Heb je klachten die niet overgaan, raadpleeg dan je huisarts.
@@ -227,6 +239,6 @@
       WhatsApp
     </a>
 
-    <script src="js/main.js?v=20261201"></script>
+    <script src="js/main.js?v=20261202"></script>
   </body>
 </html>

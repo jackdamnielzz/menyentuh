@@ -26,9 +26,14 @@
     <meta name="twitter:description" content="Massage aan huis in Lelystad: Quirina van Menyentuh komt naar je toe, en na de massage blijf je lekker thuis op de bank. Duur en prijs op aanvraag." />
     <meta name="twitter:image" content="https://www.menyentuh.nl/assets/social-preview-1200x630.jpg" />
     <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="css/styles.css?v=20261201" />
-    <link rel="stylesheet" href="css/fonts.css?v=20261201" />
+    <link rel="icon" href="assets/favicon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="preload" href="assets/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/styles.css?v=20261202" />
+    <link rel="stylesheet" href="css/fonts.css?v=20261202" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -36,13 +41,10 @@
         "name": "Massage aan huis in Lelystad",
         "serviceType": "Massage aan huis",
         "description": "Wel een massage, niet de deur uit? Quirina komt naar je toe. Na de massage trek je direct je badjas aan en blijf je thuis lekker liggen. Duur en prijs op aanvraag.",
+        "@id": "https://www.menyentuh.nl/massage-aan-huis-lelystad.html#service",
         "url": "https://www.menyentuh.nl/massage-aan-huis-lelystad.html",
         "areaServed": { "@type": "City", "name": "Lelystad" },
-        "provider": {
-          "@type": "HealthAndBeautyBusiness",
-          "name": "Menyentuh",
-          "url": "https://www.menyentuh.nl/"
-        }
+        "provider": { "@id": "https://www.menyentuh.nl/#business" }
       }
     </script>
     <script type="application/ld+json">
@@ -158,19 +160,28 @@
 
             <h2>Praktisch</h2>
             <ul>
-              <li>Een massage aan huis is mogelijk van maandag t/m zondag, op afspraak.</li>
               <li>Draag vooral kleding waarin jij je prettig voelt. Tijdens de sessie zorg ik altijd voor privacy en warmte.</li>
               <li>
                 Heb je een allergie of medische klacht? Laat bij je aanvraag even weten dát je die hebt. De details
                 bespreken we samen bij de intake. Deel medische informatie liever niet via WhatsApp of het
                 contactformulier.
               </li>
-              <li>Kan het toch niet doorgaan? Annuleer dan alsjeblieft minimaal 24 uur van tevoren.</li>
             </ul>
             <p>
               Kom je liever naar de praktijk? Bekijk dan bijvoorbeeld de
               <a href="ontspanningsmassage-lelystad.html">ontspanningsmassage in Lelystad</a>.
             </p>
+
+            <h2>Veelgestelde vragen</h2>
+            <h3>Hoe vraag ik een massage aan huis aan?</h3>
+            <p>
+              Stuur me een bericht via het <a href="contact.html#contact-form">contactformulier</a> of via WhatsApp.
+              Duur en prijs stemmen we samen af.
+            </p>
+            <h3>Op welke dagen kan een massage aan huis?</h3>
+            <p>Een massage aan huis is mogelijk van maandag t/m zondag, op afspraak.</p>
+            <h3>Kan ik mijn afspraak annuleren?</h3>
+            <p>Ja, dat kan. Doe dat alsjeblieft minimaal 24 uur van tevoren.</p>
           </div>
           <p class="form-hint spacer-sm treatment-disclaimer">
             Massage is geen vervanging voor medische zorg. Heb je klachten die niet overgaan, raadpleeg dan je huisarts.
@@ -223,6 +234,6 @@
       WhatsApp
     </a>
 
-    <script src="js/main.js?v=20261201"></script>
+    <script src="js/main.js?v=20261202"></script>
   </body>
 </html>
