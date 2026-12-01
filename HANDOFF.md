@@ -15,18 +15,16 @@ Google map and in AI assistants.
   Screenshots desktop + phone looked right.
 - `docs/decisions.md` and `docs/lessons.md` exist.
 
-## Waiting for the owner
-1. May it go live (push `main`)?
-2. Is the FAQ sentence on `contact.html` true: "het precieze adres krijg je van mij als je een afspraak maakt"
-   (text and FAQPage markup, both)? If not, reword both identically.
-3. May the lead use his Chrome with his Google account to register the site at Google Search Console and Bing?
+## Live
+The owner said yes to all three questions (1 December 2026). `main` is pushed; all 12 sitemap URLs answer 200 on
+www.menyentuh.nl and the home page shows the new version. Worktrees and branches are removed.
 
 ## Next steps
-1. After his yes: push, check the live pages, then Search Console + Bing Webmaster Tools (URL-prefix property,
-   meta tag in the site; Bing can import from Search Console), submit the sitemap.
-2. Remove the worktrees `.claude/worktrees/seo-a1`, `seo-a2`, `seo-b` and their branches (merged; plain
-   `git worktree remove` + `git branch -d`).
-3. Later: free listings elsewhere (e.g. VisitFlevoland); add the phone number to the Google Business Profile.
+1. Register the site at Google Search Console and Bing Webmaster Tools through the owner's Chrome (he agreed):
+   URL-prefix property `https://www.menyentuh.nl/`, verify with a meta tag in `index.html` (builder, then push),
+   submit `sitemap.xml`; Bing can import from Search Console. Blocked until the Chrome connection is on: this
+   session had no Chrome tools.
+2. Later: free listings elsewhere (e.g. VisitFlevoland); add the phone number to the Google Business Profile.
 
 ## Watch out
 - The duo page states "maandagavond, vanaf 20:00" (true, also on `afspraak.html:106`); the owner earlier removed

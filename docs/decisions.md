@@ -18,4 +18,10 @@ One line per decision, newest at the bottom. What the owner decided is never ask
 - Opening hours in structured data only if the booking code shows fixed hours; times are never invented.
 - No Review/AggregateRating markup for the own testimonials, no llms.txt, no paid listing services.
 - Asset version for this round: `?v=20261201` on every page.
+- Owner said yes (1 December 2026) to all three: the round goes live (pushed, live pages checked); the FAQ
+  sentence "het precieze adres krijg je van mij als je een afspraak maakt" is true and stays; the lead may use
+  his Chrome with his Google account to register the site at Google Search Console and Bing Webmaster Tools.
+- The line "maandagavond, vanaf 20:00" stays on the duo page (he was told and did not object).
+- The spacing of the "Lees meer over …" links on `behandelingen.html` is fixed in the next round that touches
+  the CSS, not on its own (a CSS change needs a new `?v=` on all 15 pages).
 - Worktrees live in `.claude/worktrees/` and are kept out of git through `.git/info/exclude`.
