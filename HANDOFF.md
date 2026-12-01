@@ -27,7 +27,13 @@ www.menyentuh.nl and the home page shows the new version. Worktrees and branches
    Bing Webmaster Tools: `www.menyentuh.nl/` is ADDED in the owner's existing Bing account (imported from
    Search Console; Bing says data takes up to 48 hours). DONE: the sitemap came along with the import, status
    Success, 12 URLs.
-2. Later: free listings elsewhere (e.g. VisitFlevoland); add the phone number to the Google Business Profile.
+2. Research round done (outcomes in `docs/decisions.md`, section "research round"). A technical round is being
+   built in three worktrees under `.claude/worktrees/` (tech-pages, tech-landing, tech-assets). When all three
+   report: merge into `main`, run the full check (rules in `docs/lessons.md`; also: icon files exist,
+   `vercel.json` parses), screenshot, then push ONLY after the owner's yes. Then remove the worktrees.
+   Asked the owner: may it go live; does Quirina travel to Dronten, Swifterbant, Biddinghuizen, Zeewolde and
+   Almere for home massage; does he want step-by-step guidance for the Google profile, Bing Places and Apple.
+3. Later: free listings elsewhere (e.g. VisitFlevoland); add the phone number to the Google Business Profile.
 
 ## Watch out
 - The duo page states "maandagavond, vanaf 20:00" (true, also on `afspraak.html:106`); the owner earlier removed

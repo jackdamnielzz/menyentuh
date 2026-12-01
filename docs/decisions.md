@@ -27,4 +27,28 @@ One line per decision, newest at the bottom. What the owner decided is never ask
 - The line "maandagavond, vanaf 20:00" stays on the duo page (he was told and did not object).
 - The spacing of the "Lees meer over …" links on `behandelingen.html` is fixed in the next round that touches
   the CSS, not on its own (a CSS change needs a new `?v=` on all 15 pages).
+
+## 1 December 2026: research round (four online researchers) and what follows from it
+
+- Aim: "<treatment> Lelystad" on the site, never the bare word "massage". Bare and "in de buurt" searches are
+  decided by the searcher's position and the Google Business Profile (Google help answer 7091), not page text.
+- No page per nearby town (Google spam policy: doorway pages). One honest "werkgebied" text naming the places
+  Quirina really travels to; waits for the owner's answer on which places.
+- For AI assistants nothing special is built: Google states no extra requirements for AI Overviews / AI Mode;
+  llms.txt stays ruled out (no vendor uses it, re-checked); no crawler is blocked and that stays so.
+- Biggest gains are outside the site, in the owner's hands: more Google reviews (1 now, 18 testimonials on the
+  site; asking real clients is allowed, rewards and selecting only happy clients are not), a complete Google
+  Business Profile (phone, services, service areas, booking link, own photos), Bing Places and Apple Business
+  Connect. No long lists of directories.
+- FAQPage markup no longer gives a Google rich result (since 7 May 2026); the existing block on contact stays,
+  no new FAQPage markup is added. New FAQ sections are plain text.
+- Technical round (built by three builders, branch names tech-pages, tech-landing, tech-assets): raster favicon
+  + ico, WebSite JSON-LD and one business @id, shorter home title, font preload, sitemap without changefreq and
+  priority, redirects from addresses without `.html` (NOT `cleanUrls`), spacing of the "Lees meer" links, short
+  plain FAQ on each landing page. Asset version `?v=20261202`. Goes live only after the owner's yes.
+- Not done on purpose: opening hours markup (no fixed hours), street address or geo, hero image srcset (small
+  gain), photos on the landing pages (needs own photos from the owner), IndexNow (small gain for a 12-page site;
+  revisit if Bing stays slow).
+- Topics that need Quirina's own answers before they can go on the site: cadeaubon, travel costs for home
+  visits, from how many weeks a pregnancy massage, insurance, what is needed at home.
 - Worktrees live in `.claude/worktrees/` and are kept out of git through `.git/info/exclude`.
