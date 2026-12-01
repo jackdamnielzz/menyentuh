@@ -2665,3 +2665,10 @@ main {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* "Lees meer over ... ->" link in a treatment card: a little air above it.
+   Must beat ".section-treatment-showcase .treatment-card p { margin: 0 }"
+   (same specificity, so it has to stay below that rule). */
+.treatment-card p.review-hint {
+  margin-top: 0.5rem;
+}
