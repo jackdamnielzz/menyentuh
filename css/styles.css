@@ -2636,3 +2636,32 @@ main {
 .hero-about-title {
   margin: 0 0 12px;
 }
+
+/* Landing pages per treatment (zwangerschapsmassage-lelystad.html and friends) */
+.landing-content {
+  max-width: 760px;
+  color: var(--muted);
+}
+
+.landing-content h2 {
+  margin: 40px 0 12px;
+  font-size: clamp(1.5rem, 3vw, 1.9rem);
+}
+
+.landing-content h2:first-child {
+  margin-top: 0;
+}
+
+.landing-content ul {
+  padding-left: 1.2em;
+}
+
+.landing-content li {
+  margin-bottom: 8px;
+}
+
+.landing-content a {
+  color: var(--green-900);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
