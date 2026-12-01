@@ -25,5 +25,11 @@ Short rules, each with the example that caused it. Merge into an existing rule, 
   was 200 (false alarm, the new version was still spreading). Retry once before investigating.
 - **The full check lives in `scripts/check-site.js`** (`node scripts/check-site.js .`). It skips Google's
   verification file (`google*.html`), which has no canonical or h1 on purpose; that was a false alarm too.
+- **From Git Bash, an argument that starts with `/` is rewritten into a Windows path.** Example (1 December
+  2026): `bing.mts aanmelden /over/` arrived as `c:/Program Files/Git/over/`. Prefix such commands with
+  `MSYS_NO_PATHCONV=1`; the script now refuses any URL outside the site (E_URL_BUITEN_SITE).
+- **Search data:** `node --env-file=D:/Programmeren/MaasISO/maasiso/.env.local scripts/gsc.mts <opdracht>` and
+  `scripts/bing.mts status` (see `scripts/README-zoekgegevens.md`). Send the output to a file and read its
+  last lines. A new property shows "Nog geen gegevens" for the first days: that is not an error.
 - **Page copy uses only facts already on the site.** No health claims beyond the careful wording that is there
   ("kan helpen bij"), no invented details about the practice.

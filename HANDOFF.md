@@ -30,14 +30,16 @@ www.menyentuh.nl and the home page shows the new version. Worktrees and branches
 2. Research round done (outcomes in `docs/decisions.md`, section "research round"). The technical round that
    followed is LIVE and checked (icons, WebSite JSON-LD, redirects without `.html`, plain FAQ on the landing
    pages, `?v=20261202`); its worktrees are removed. Full check: `node scripts/check-site.js .`
-3. Search data access: a builder is making `scripts/gsc.mts` and `scripts/bing.mts` in the worktree
-   `.claude/worktrees/zoek-toegang` (branch zoek-toegang). When it reports: read the diff for secret handling
-   (nothing printed, no secret copied), merge, push, remove the worktree. Google works only after the owner has
-   added the robot account (maasiso-bot service account) as a Full user of the menyentuh property; steps given.
-4. Waiting for the owner: his wife's answer on which nearby places she travels to (then a "werkgebied" text);
-   a screenshot of business.google.com/locations to start the guided completion of the Google Business Profile
-   (phone, services, service areas, booking link, photos, review link), then Bing Places and Apple Maps.
-3. Later: free listings elsewhere (e.g. VisitFlevoland); add the phone number to the Google Business Profile.
+3. Search data access WORKS (tested 1 December 2026): `scripts/gsc.mts` and `scripts/bing.mts`, run with
+   `node --env-file=D:/Programmeren/MaasISO/maasiso/.env.local` (see `scripts/README-zoekgegevens.md`). The
+   robot account is a Full user of `https://www.menyentuh.nl/`. Search Console has no figures yet (new
+   property); Bing shows the sitemap with 12 URLs. No secret is stored in this project.
+4. Waiting for the owner: his wife's answer on which nearby places she travels to (then a "werkgebied" text).
+   The Google Business Profile is in his WIFE's Google account (his own shows only MaasISO; he must NOT use
+   "Add business", that makes a duplicate). A WhatsApp text was given so she adds him as owner; he then accepts
+   the invitation and sends a screenshot of business.google.com/locations. Then guide him through completing
+   the profile (phone, services, service areas, booking link, photos, review link), then Bing Places and Apple.
+5. Later: free listings elsewhere (e.g. VisitFlevoland); add the phone number to the Google Business Profile.
 
 ## Watch out
 - The duo page states "maandagavond, vanaf 20:00" (true, also on `afspraak.html:106`); the owner earlier removed
