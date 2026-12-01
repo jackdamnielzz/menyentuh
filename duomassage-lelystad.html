@@ -26,9 +26,14 @@
     <meta name="twitter:description" content="Duomassage in Lelystad door Mart en Quirina: samen ontspannen in een massageruimte in Lelystad of bij jullie thuis, 60 of 90 minuten, vanaf €140." />
     <meta name="twitter:image" content="https://www.menyentuh.nl/assets/social-preview-1200x630.jpg" />
     <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="css/styles.css?v=20261201" />
-    <link rel="stylesheet" href="css/fonts.css?v=20261201" />
+    <link rel="icon" href="assets/favicon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="preload" href="assets/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/styles.css?v=20261202" />
+    <link rel="stylesheet" href="css/fonts.css?v=20261202" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -36,13 +41,10 @@
         "name": "Duomassage in Lelystad",
         "serviceType": "Duomassage",
         "description": "Het ontspanningsmoment voor iedereen die samen wil onthaasten, genieten en de onderlinge verbinding wil versterken. Gegeven door Mart en Quirina, in de praktijk of bij jullie thuis.",
+        "@id": "https://www.menyentuh.nl/duomassage-lelystad.html#service",
         "url": "https://www.menyentuh.nl/duomassage-lelystad.html",
         "areaServed": { "@type": "City", "name": "Lelystad" },
-        "provider": {
-          "@type": "HealthAndBeautyBusiness",
-          "name": "Menyentuh",
-          "url": "https://www.menyentuh.nl/"
-        },
+        "provider": { "@id": "https://www.menyentuh.nl/#business" },
         "offers": [
           {
             "@type": "Offer",
@@ -192,20 +194,29 @@
 
             <h2>Praktisch</h2>
             <ul>
-              <li>De duomassage is alleen te boeken op maandagavond, vanaf 20:00.</li>
               <li>Kom vooral in de kleding waarin jullie je prettig voelen. Tijdens de sessie zorgen we altijd voor privacy en warmte.</li>
               <li>
                 Heeft een van jullie een allergie of medische klacht? Laat bij het maken van de afspraak even weten
                 dát die er is. De details bespreken we samen bij de intake. Deel medische informatie liever niet via
                 WhatsApp of het contactformulier.
               </li>
-              <li>Kan het toch niet doorgaan? Annuleer dan alsjeblieft minimaal 24 uur van tevoren.</li>
             </ul>
             <p>
               Liever alleen een moment voor jezelf? Bekijk dan de
               <a href="ontspanningsmassage-lelystad.html">ontspanningsmassage in Lelystad</a> of alle
               <a href="behandelingen.html">behandelingen</a>.
             </p>
+
+            <h2>Veelgestelde vragen</h2>
+            <h3>Waar vindt de duomassage plaats?</h3>
+            <p>
+              In de praktijk ontvangen we jullie in de massageruimte van Herodicus massage, Albatroslaan 215 in
+              Lelystad. Dat is niet het adres van Menyentuh zelf. Liever thuis? Dan komen Mart en ik naar jullie toe.
+            </p>
+            <h3>Wanneer kunnen we een duomassage boeken?</h3>
+            <p>De duomassage is alleen te boeken op maandagavond, vanaf 20:00.</p>
+            <h3>Kunnen we de afspraak annuleren of verzetten?</h3>
+            <p>Ja, dat kan kosteloos tot uiterlijk 24 uur van tevoren.</p>
           </div>
           <p class="form-hint spacer-sm treatment-disclaimer">
             Massage is geen vervanging voor medische zorg. Heb je klachten die niet overgaan, raadpleeg dan je huisarts.
@@ -256,6 +267,6 @@
       WhatsApp
     </a>
 
-    <script src="js/main.js?v=20261201"></script>
+    <script src="js/main.js?v=20261202"></script>
   </body>
 </html>
