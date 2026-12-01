@@ -24,7 +24,9 @@ www.menyentuh.nl and the home page shows the new version. Worktrees and branches
    owner's OWN Google account (his wife leaves it to him), verified with the file
    `googlef78cfa1c1eaa484b.html` in the site root (never remove or ignore it), sitemap submitted, status
    Success, 12 pages found. His Search Console is in English.
-   Bing Webmaster Tools: the owner does it himself, guided; steps given ("Import from Google Search Console").
+   Bing Webmaster Tools: `www.menyentuh.nl/` is ADDED in the owner's existing Bing account (imported from
+   Search Console; Bing says data takes up to 48 hours). Last step given to him: submit
+   `https://www.menyentuh.nl/sitemap.xml` under "Sitemaps".
 2. Later: free listings elsewhere (e.g. VisitFlevoland); add the phone number to the Google Business Profile.
 
 ## Watch out
