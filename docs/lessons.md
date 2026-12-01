@@ -20,5 +20,10 @@ Short rules, each with the example that caused it. Merge into an existing rule, 
 - **Everything in the repo is served by the website unless `.vercelignore` names it.** Example (1 December 2026):
   `HANDOFF.md`, `docs/`, the intake forms and loose images answered 200 on www.menyentuh.nl. Every new internal
   file or folder goes into `.vercelignore` in the same commit; after a push, check one internal file gives 404.
+- **Right after a push, one 404 on a new file is not yet a finding.** Example (1 December 2026):
+  `assets/favicon-192.png` gave 404 seconds after the deploy while its neighbours gave 200; one retry later it
+  was 200 (false alarm, the new version was still spreading). Retry once before investigating.
+- **The full check lives in `scripts/check-site.js`** (`node scripts/check-site.js .`). It skips Google's
+  verification file (`google*.html`), which has no canonical or h1 on purpose; that was a false alarm too.
 - **Page copy uses only facts already on the site.** No health claims beyond the careful wording that is there
   ("kan helpen bij"), no invented details about the practice.

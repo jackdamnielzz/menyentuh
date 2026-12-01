@@ -27,12 +27,16 @@ www.menyentuh.nl and the home page shows the new version. Worktrees and branches
    Bing Webmaster Tools: `www.menyentuh.nl/` is ADDED in the owner's existing Bing account (imported from
    Search Console; Bing says data takes up to 48 hours). DONE: the sitemap came along with the import, status
    Success, 12 URLs.
-2. Research round done (outcomes in `docs/decisions.md`, section "research round"). A technical round is being
-   built in three worktrees under `.claude/worktrees/` (tech-pages, tech-landing, tech-assets). When all three
-   report: merge into `main`, run the full check (rules in `docs/lessons.md`; also: icon files exist,
-   `vercel.json` parses), screenshot, then push ONLY after the owner's yes. Then remove the worktrees.
-   Asked the owner: may it go live; does Quirina travel to Dronten, Swifterbant, Biddinghuizen, Zeewolde and
-   Almere for home massage; does he want step-by-step guidance for the Google profile, Bing Places and Apple.
+2. Research round done (outcomes in `docs/decisions.md`, section "research round"). The technical round that
+   followed is LIVE and checked (icons, WebSite JSON-LD, redirects without `.html`, plain FAQ on the landing
+   pages, `?v=20261202`); its worktrees are removed. Full check: `node scripts/check-site.js .`
+3. Search data access: a builder is making `scripts/gsc.mts` and `scripts/bing.mts` in the worktree
+   `.claude/worktrees/zoek-toegang` (branch zoek-toegang). When it reports: read the diff for secret handling
+   (nothing printed, no secret copied), merge, push, remove the worktree. Google works only after the owner has
+   added the robot account (maasiso-bot service account) as a Full user of the menyentuh property; steps given.
+4. Waiting for the owner: his wife's answer on which nearby places she travels to (then a "werkgebied" text);
+   a screenshot of business.google.com/locations to start the guided completion of the Google Business Profile
+   (phone, services, service areas, booking link, photos, review link), then Bing Places and Apple Maps.
 3. Later: free listings elsewhere (e.g. VisitFlevoland); add the phone number to the Google Business Profile.
 
 ## Watch out
